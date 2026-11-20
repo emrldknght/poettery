@@ -1,6 +1,7 @@
 ---
 layout: poem
 title: Призрак
+is-song: true
 ---
 
 ```text

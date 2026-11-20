@@ -2,6 +2,7 @@
 layout: poem
 date: xx-xx-2008
 analyzed: gemini
+is-song: true
 ---
 <table>  
   <tr>  

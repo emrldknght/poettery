@@ -3,6 +3,7 @@ layout: poem
 title: Маяк
 date: 10-08-2026
 review: qwen-100926
+pub-in: vk-11-11-2026
 ---
 
 Я долго-долго

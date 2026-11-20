@@ -3,6 +3,7 @@ layout: poem
 title: Шакал
 date: 23-02-2026
 review: qwen-110926
+pub-in: vk-12-11-2026
 ---
 
 Мама холст отбели  

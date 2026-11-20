@@ -1,6 +1,7 @@
 ---
 layout: poem
 title: Игра в войну
+is-song: true
 ---
 
 ```text

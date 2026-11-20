@@ -2,6 +2,7 @@
 layout: poem
 title: Колыбельная - Бес
 pub-in: vk-19102026
+is-song: true
 ---
 
 ```text

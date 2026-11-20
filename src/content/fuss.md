@@ -1,6 +1,8 @@
 ---
 layout: poem
 title: Суета
+pub-in: vk-11-11-2026
+is-song: true
 ---
 
 ```text
