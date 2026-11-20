@@ -1,6 +1,6 @@
 #!/bin/bash
 # Пути
-CONTENT_DIR="./content"
+CONTENT_DIR="./src/content"
 OUTPUT_FILE="./all_poems.md"
 
 # Папки для исключения (добавляй/убирай по необходимости)
